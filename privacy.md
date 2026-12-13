@@ -16,7 +16,7 @@ This Privacy Notice explains how **SewForm** ("the App"), developed by Barnaby D
 
 ## Local Storage & Files
 
-- **On-Device Storage:** Your garment projects, pattern jigs, and Jig Library are saved locally on your iPad inside the App's Documents directory.
+- **On-Device Storage:** Your garment projects, pattern jigs, and Jig Library are saved locally on your iPad inside the App's private on-device storage (Application Support directory).
 - **File Import & Export:** When you choose to import or export `.sewform`, `.svg`, or `.pdf` files, SewForm only accesses the specific files and locations you select through the system file picker or iPadOS Files integration.
 - **Backups:** If you use iCloud Backup or back up your iPad to a computer, Apple's standard device backup mechanisms may include your locally stored SewForm files according to your device settings.
 

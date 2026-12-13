@@ -19,7 +19,7 @@ When reporting a bug, it helps to include your iPad model, iPadOS version, SewFo
 SewForm requires an **iPad running iPadOS 18.0 or later**. Apple Pencil is supported for sketching and drafting, and you can also draw with your finger (toggle **Apple Pencil Only** in the drafting controls).
 
 ### Where are my projects and Jig Library saved?
-All projects and saved library jigs are stored locally on your iPad. Because SewForm supports iPadOS File Sharing, you can also view, back up, or copy your project files using the **Files** app (under *On My iPad → SewForm*).
+All projects and saved library jigs are stored privately on your iPad inside the app's local storage (and are included in standard iPad and iCloud device backups). To back up, copy, or share a project in the **Files** app, use **Import / Export → Export .sewform Project** to save a `.sewform` file to iCloud Drive, *On My iPad → SewForm*, or any other folder.
 
 ### What file formats can I import and export?
 - **`.sewform`**: Native SewForm garment project files for sharing or backing up full projects.
