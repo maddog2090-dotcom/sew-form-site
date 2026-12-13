@@ -7,7 +7,7 @@ Thank you for using **SewForm**, the 2D garment pattern drafting and 3D sewing p
 If you have questions, feedback, feature requests, or need help with an issue, please reach out:
 
 - **Email:** maddog2090@hotmail.com
-- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/maddog2090-dotcom/sew-form-site.git)
+- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/maddog2090-dotcom/sew-form-site/issues)
 
 When reporting a bug, it helps to include your iPad model, iPadOS version, SewForm version, and (if possible) steps to reproduce the issue.
 
