@@ -36,4 +36,4 @@ No. SewForm works completely offline and does not require sign-in or a subscript
 
 ## Privacy
 
-Read our [Privacy Notice](./privacy).
+Read our [Privacy Notice](https://github.com/maddog2090-dotcom/sew-form-site/blob/main/privacy.md).
